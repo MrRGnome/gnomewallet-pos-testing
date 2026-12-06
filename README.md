@@ -1,0 +1,3 @@
+# GnomeWallet test build
+
+**DO NOT USE FOR ANY REAL FUNDS, THIS WALLET IS NOT SAFE. TESTING ONLY**
